@@ -137,33 +137,10 @@
                 <a href="#">Смотреть все <i class="fa-solid fa-arrow-right"></i></a>
             </div>
 
-            <div class="products-grid">
-                <div class="product-card">
-                    <div class="product-images">
-                        <img src="images/products/1.jpg" alt="">
+            <div class="products-grid" id="popular-products">
 
-                        <button class="favorite">
-                            <i class="fa-regular fa-heart"></i>
-                        </button>
-                    </div>
-                    <div class="product-info">
-                        <h3>Футболка базовая</h3>
-                        
-                        <p class="price">4 990тг</p>
-
-                        <div class="colors">
-                            <span></span>
-                            <span></span>
-                            <span></span>
-                        </div>
-                        <button class="card-btn">
-                            В  корзину
-                        </button>
-
-                    </div>
-                </div>
             </div>
-            
+
         </div>
 
 
@@ -172,42 +149,218 @@
     <section class="collections">
         <div class="container">
             <h2 class="collections-title"> Колекция</h2>
-            <div class="collections-grid">
-                <div class="collection-card">
-                    <div class="collection-info">
-                        <h3> Весна / Лето 2026 </h3>
-                        <p>Легкие образы <br> для теплых дней</p>
+            <div class="collections-grid" id="collections-list"> </div>
 
-                        <a href="#"> 
-                            Смотреть Колекцию <i class="fa fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-
-                    <div class="collection-image">
-                        <img src="images/collection/removebg-preview.png" alt="">
-                    </div>
-
-                </div>
-            </div>
 
 
         </div>
 
     </section>
 
-    <section class="products">
-        <div class="container"></div>
+    <section class="products new">
+        <div class="container">
+            <div class="products-title">
+                <h2>Новинки </h2>
+
+                <a href="#">Смотреть все <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="products-grid" id="new-products">
+
+            </div>
+
+        </div>
 
     </section>
 
     <section class="advantages">
-        <div class="container"></div>
+        <div class="container">
 
+            <div class="advantages-grid">
+
+                <div class="advantage">
+
+                    <div class="advantage-icon">
+                        <i class="fa-solid fa-truck"></i>
+                    </div>
+
+                    <div class="advantage-info">
+                        <h3>Бесплатная доставка</h3>
+                        <p>При заказе от 20 000 тг</p>
+                    </div>
+
+                </div>
+
+
+                <div class="advantage">
+
+                    <div class="advantage-icon">
+                        <i class="fa-solid fa-credit-card"></i>
+                    </div>
+
+                    <div class="advantage-info">
+                        <h3>Удобная оплата</h3>
+                        <p>Оплачивайте заказ удобным способом</p>
+                    </div>
+
+                </div>
+
+
+                <div class="advantage">
+
+                    <div class="advantage-icon">
+                        <i class="fa-solid fa-rotate-left"></i>
+                    </div>
+
+                    <div class="advantage-info">
+                        <h3>Легкий возврат</h3>
+                        <p>14 дней на возврат товара</p>
+                    </div>
+
+                </div>
+
+
+                <div class="advantage">
+
+                    <div class="advantage-icon">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+
+                    <div class="advantage-info">
+                        <h3>Поддержка</h3>
+                        <p>Поможем с выбором товара</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
     </section>
     <footer class="footer">
-        <div class="container"></div>
+
+        <div class="container">
+
+            <!-- Подписка на новости -->
+            <div class="footer-subscribe">
+
+                <div class="subscribe-info">
+                    <h2>Будьте в курсе новинок</h2>
+                    <p>
+                        Подпишитесь на нашу рассылку,
+                        чтобы первыми узнавать о новых коллекциях
+                        и специальных предложениях.
+                    </p>
+                </div>
+
+                <form class="subscribe-form">
+
+                    <input type="email" placeholder="Ваш email">
+
+                    <button type="submit">
+                        Подписаться
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <hr>
+
+
+            <!-- Основной футер -->
+            <div class="footer-content">
+
+                <!-- 1 колонка -->
+                <div class="footer-column footer-logo">
+
+                    <div class="logo">
+
+                        <h1>Urban</h1>
+                        <span>store</span>
+
+                    </div>
+
+                    <p>
+                        © 2026 Urban Store.
+                        Все права защищены.
+                    </p>
+
+                </div>
+
+
+                <!-- 2 колонка -->
+                <div class="footer-column">
+
+                    <h3>О нас</h3>
+
+                    <ul>
+                        <li><a href="#">О компании</a></li>
+                        <li><a href="#">Наша команда</a></li>
+                        <li><a href="#">Новости</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Отзывы</a></li>
+                    </ul>
+
+                </div>
+
+
+                <!-- 3 колонка -->
+                <div class="footer-column">
+
+                    <h3>Каталог</h3>
+
+                    <ul>
+                        <li><a href="#">Мужчинам</a></li>
+                        <li><a href="#">Женщинам</a></li>
+                        <li><a href="#">Джинсы</a></li>
+                        <li><a href="#">Толстовки</a></li>
+                        <li><a href="#">Обувь</a></li>
+                    </ul>
+
+                </div>
+
+
+                <!-- 4 колонка -->
+                <div class="footer-column">
+
+                    <h3>Покупателям</h3>
+
+                    <ul>
+                        <li><a href="#">Доставка</a></li>
+                        <li><a href="#">Оплата</a></li>
+                        <li><a href="#">Возврат</a></li>
+                        <li><a href="#">Размеры</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+
+                </div>
+
+
+                <!-- 5 колонка -->
+                <div class="footer-column">
+
+                    <h3>Контакты</h3>
+
+                    <ul>
+                        <li><a href="#">Контакты</a></li>
+                        <li><a href="#">Магазины</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Telegram</a></li>
+                        <li><a href="#">Поддержка</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
 
     </footer>
+
+
+    <script src="protected/js/index.js"></script>
 </body>
 
 </html>

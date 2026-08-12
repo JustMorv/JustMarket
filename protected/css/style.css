@@ -442,3 +442,1184 @@ section {
 
 
 /* --------------collections----------- */
+
+
+/* --------------new----------- */
+
+.new  .new-image{
+    height: 150px;
+    position: relative;
+    overflow: hidden;
+}
+
+.new-image img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+
+/* --------------new----------- */
+
+
+/* --------------ADVANTAGES----------- */
+
+.advantages {
+    width: 100%;
+    padding: 40px 0;
+    background-color: #e5e5e5;
+}
+
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.advantage {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.advantage-icon {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: white;
+    border-radius: 50%;
+
+    font-size: 22px;
+    color: #222;
+
+    flex-shrink: 0;
+}
+
+.advantage-info h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+    color: #222;
+}
+
+.advantage-info p {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.3;
+}
+
+
+/* Адаптация для планшета */
+
+@media (max-width: 900px) {
+
+    .advantages-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* Адаптация для телефона */
+
+@media (max-width: 500px) {
+
+    .advantages-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* --------------ADVANTAGES----------- */
+
+/* --------------FOOTER----------- */
+
+.footer {
+    width: 100%;
+    background-color: #e5e5e5;
+    padding: 50px 0 40px;
+}
+
+
+/* Подписка */
+
+.footer-subscribe {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding-bottom: 40px;
+}
+
+.subscribe-info {
+    max-width: 550px;
+}
+
+.subscribe-info h2 {
+    font-size: 24px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.subscribe-info p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* Форма */
+
+.subscribe-form {
+    display: flex;
+    width: 500px;
+}
+
+.subscribe-form input {
+    width: 100%;
+    height: 45px;
+
+    padding: 0 15px;
+
+    border: 1px solid #aaa;
+    border-right: none;
+
+    outline: none;
+    background-color: white;
+
+    font-size: 14px;
+}
+
+.subscribe-form button {
+    height: 45px;
+
+    padding: 0 25px;
+
+    border: 1px solid #222;
+
+    background-color: #222;
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: all 0.3s;
+}
+
+.subscribe-form button:hover {
+    background-color: white;
+    color: #222;
+}
+
+
+/* Линия */
+
+.footer hr {
+    border: none;
+    border-top: 1px solid #bbb;
+    margin: 0 0 40px;
+}
+
+
+/* Основной футер */
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr repeat(4, 1fr);
+    gap: 40px;
+}
+
+
+/* Колонки */
+
+.footer-column h3 {
+    font-size: 16px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column li {
+    margin-bottom: 12px;
+}
+
+.footer-column a {
+    color: #555;
+    text-decoration: none;
+    font-size: 14px;
+
+    transition: all 0.3s;
+}
+
+.footer-column a:hover {
+    color: #111;
+}
+
+
+/* Логотип */
+
+.footer-logo .logo {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.footer-logo .logo h1 {
+    font-size: 34px;
+    letter-spacing: 4px;
+}
+
+.footer-logo .logo span {
+    font-size: 14px;
+    letter-spacing: 4px;
+}
+
+.footer-logo > p {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.5;
+    max-width: 220px;
+}
+
+
+/* Адаптация */
+
+@media (max-width: 900px) {
+
+    .footer-subscribe {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .subscribe-form {
+        width: 100%;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .footer {
+        padding: 40px 0 30px;
+    }
+
+    .footer-subscribe {
+        gap: 25px;
+    }
+
+    .subscribe-form {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .subscribe-form input {
+        border-right: 1px solid #aaa;
+    }
+
+    .subscribe-form button {
+        width: 100%;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+}
+
+
+/* =====================================================
+   АДАПТИВНОСТЬ САЙТА
+   ===================================================== */
+
+
+/* =====================================================
+   БОЛЬШИЕ ЭКРАНЫ
+   1280px+
+   ===================================================== */
+
+@media (min-width: 1281px) {
+
+    .container {
+        max-width: 1280px;
+    }
+
+}
+
+
+/* =====================================================
+   НОУТБУКИ
+   1100px - 1280px
+   ===================================================== */
+
+@media (max-width: 1280px) {
+
+    .container {
+        max-width: 1200px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    /* HEADER */
+
+    .navbar {
+        grid-template-columns: 160px 1fr 120px;
+    }
+
+    .menu {
+        gap: 20px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .icons {
+        gap: 18px;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        height: 420px;
+    }
+
+    .hero-info h1 {
+        font-size: 40px;
+    }
+
+
+    /* CATEGORIES */
+
+    .caregotes-grid {
+        grid-template-columns: repeat(4, 1fr);
+        row-gap: 25px;
+    }
+
+
+    /* PRODUCTS */
+
+    .products-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .product-images {
+        height: 280px;
+    }
+
+
+    /* COLLECTIONS */
+
+    .collections-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* ADVANTAGES */
+
+    .advantages-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 30px;
+    }
+
+}
+
+
+/* =====================================================
+   ПЛАНШЕТ
+   769px - 1024px
+   ===================================================== */
+
+@media (max-width: 1024px) {
+
+    .container {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+
+    /* ================= HEADER ================= */
+
+    .top-bar {
+        font-size: 13px;
+    }
+
+    .navbar {
+        grid-template-columns: 150px 1fr 100px;
+        padding: 15px 0;
+    }
+
+    .logo h1 {
+        font-size: 30px;
+    }
+
+    .logo span {
+        font-size: 12px;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 13px;
+    }
+
+    .icons {
+        gap: 15px;
+    }
+
+    .icons a {
+        font-size: 17px;
+    }
+
+
+    /* ================= HERO ================= */
+
+    .hero {
+        height: 380px;
+    }
+
+    .hero-info {
+        width: 400px;
+    }
+
+    .hero-info h1 {
+        font-size: 36px;
+    }
+
+    .hero-info p {
+        font-size: 17px;
+        margin-bottom: 30px;
+    }
+
+
+    /* ================= CATEGORIES ================= */
+
+    .categories {
+        padding: 30px 0;
+    }
+
+    .caregotes-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px 15px;
+    }
+
+    .category img {
+        width: 100px;
+        height: 100px;
+    }
+
+
+    /* ================= PRODUCTS ================= */
+
+    .products {
+        padding: 30px 0;
+    }
+
+    .products-title {
+        margin: 15px 0 20px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+
+    .product-images {
+        height: 280px;
+    }
+
+
+    /* ================= COLLECTIONS ================= */
+
+    .collections {
+        padding: 30px 0;
+    }
+
+    .collections-title {
+        font-size: 30px;
+    }
+
+    .collections-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .collection-card {
+        height: 230px;
+    }
+
+
+    /* ================= ADVANTAGES ================= */
+
+    .advantages {
+        padding: 35px 0;
+    }
+
+    .advantages-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+
+    /* ================= FOOTER ================= */
+
+    .footer-subscribe {
+        gap: 30px;
+    }
+
+    .subscribe-info {
+        max-width: 450px;
+    }
+
+    .subscribe-form {
+        width: 400px;
+    }
+
+    .footer-content {
+        grid-template-columns: 2fr repeat(2, 1fr);
+        row-gap: 40px;
+    }
+
+}
+
+
+/* =====================================================
+   МАЛЕНЬКИЙ ПЛАНШЕТ / БОЛЬШОЙ ТЕЛЕФОН
+   601px - 768px
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    section {
+        padding: 40px 0;
+    }
+
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+
+    /* ================= HEADER ================= */
+
+    .top-bar {
+        padding: 8px 5px;
+        font-size: 12px;
+    }
+
+    .top-links {
+        gap: 8px;
+    }
+
+
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        padding: 15px 0;
+    }
+
+    .navbar .logo {
+        text-align: left;
+    }
+
+    /*
+       На планшете меню прячем,
+       чтобы оно не ломало шапку.
+    */
+
+    .menu {
+        display: none;
+    }
+
+    .icons {
+        gap: 20px;
+    }
+
+
+    /* ================= HERO ================= */
+
+    .hero {
+        height: 350px;
+        background-position: center;
+    }
+
+    .hero .container {
+        align-items: center;
+    }
+
+    .hero-info {
+        width: 55%;
+    }
+
+    .hero-info h1 {
+        font-size: 32px;
+    }
+
+    .hero-info p {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    .hero-info a {
+        display: inline-block;
+        padding: 13px 22px;
+        font-size: 14px;
+    }
+
+
+    /* ================= CATEGORIES ================= */
+
+    .caregotes-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px 10px;
+    }
+
+    .category img {
+        width: 85px;
+        height: 85px;
+    }
+
+    .category p {
+        font-size: 13px;
+    }
+
+
+    /* ================= PRODUCTS ================= */
+
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .product-images {
+        height: 300px;
+    }
+
+    .product-info h3 {
+        font-size: 14px;
+    }
+
+    .product-info .price {
+        font-size: 14px;
+    }
+
+
+    /* ================= COLLECTIONS ================= */
+
+    .collection-card {
+        height: 220px;
+        grid-template-columns: 60% 40%;
+    }
+
+    .collection-info {
+        padding: 20px;
+    }
+
+    .collection-info h3 {
+        font-size: 21px;
+        margin-bottom: 12px;
+    }
+
+    .collection-info p {
+        font-size: 15px;
+        margin-bottom: 15px;
+    }
+
+
+    /* ================= ADVANTAGES ================= */
+
+    .advantages-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 15px;
+    }
+
+    .advantage {
+        gap: 10px;
+    }
+
+    .advantage-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 19px;
+    }
+
+    .advantage-info h3 {
+        font-size: 14px;
+    }
+
+    .advantage-info p {
+        font-size: 12px;
+    }
+
+
+    /* ================= FOOTER ================= */
+
+    .footer-subscribe {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .subscribe-info {
+        max-width: 100%;
+    }
+
+    .subscribe-form {
+        width: 100%;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 25px;
+    }
+
+}
+
+
+/* =====================================================
+   ТЕЛЕФОН
+   до 600px
+   ===================================================== */
+
+@media (max-width: 600px) {
+
+    section {
+        padding: 30px 0;
+    }
+
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+
+    /* ================= HEADER ================= */
+
+    .top-bar {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 8px 0;
+        font-size: 11px;
+    }
+
+    .top-bar > span {
+        max-width: 65%;
+    }
+
+    .top-links {
+        gap: 7px;
+        white-space: nowrap;
+    }
+
+
+    .navbar {
+        padding: 13px 0;
+    }
+
+    .logo h1 {
+        font-size: 27px;
+    }
+
+    .logo span {
+        font-size: 11px;
+    }
+
+    .icons {
+        gap: 16px;
+    }
+
+    .icons a {
+        font-size: 17px;
+    }
+
+
+    /* ================= HERO ================= */
+
+    .hero {
+        height: 430px;
+        background-position: 65% center;
+    }
+
+    .hero .container {
+        display: flex;
+        align-items: flex-end;
+        padding-bottom: 40px;
+    }
+
+    .hero-info {
+        width: 100%;
+    }
+
+    .hero-info h1 {
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+
+    .hero-info p {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    .hero-info a {
+        padding: 12px 20px;
+        font-size: 13px;
+    }
+
+
+    /* ================= CATEGORIES ================= */
+
+    .categories {
+        padding: 25px 0;
+    }
+
+    .caregotes-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px 5px;
+    }
+
+    .category img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .category p {
+        font-size: 11px;
+        margin-top: 7px;
+    }
+
+
+    /* ================= PRODUCTS ================= */
+
+    .products {
+        padding: 25px 0;
+    }
+
+    .products-title {
+        margin: 10px 0 15px;
+    }
+
+    .products-title h2 {
+        font-size: 18px;
+    }
+
+    .products-title a {
+        font-size: 12px;
+    }
+
+    .products-title a i {
+        margin-left: 5px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .product-images {
+        height: 230px;
+    }
+
+    .favorite {
+        top: 10px;
+        right: 10px;
+        font-size: 17px;
+    }
+
+    .product-info {
+        padding: 8px;
+    }
+
+    .product-info h3 {
+        font-size: 13px;
+        margin-bottom: 7px;
+    }
+
+    .product-info .price {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+
+    .colors {
+        gap: 7px;
+        margin-bottom: 12px;
+    }
+
+    .colors span {
+        width: 11px;
+        height: 11px;
+    }
+
+    .card-btn {
+        padding: 8px 5px;
+        font-size: 12px;
+    }
+
+
+    /* ================= COLLECTIONS ================= */
+
+    .collections {
+        padding: 25px 0;
+    }
+
+    .collections-title {
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+
+    .collections-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .collection-card {
+        height: 200px;
+        grid-template-columns: 60% 40%;
+    }
+
+    .collection-info {
+        padding: 15px;
+    }
+
+    .collection-info h3 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .collection-info p {
+        font-size: 13px;
+        margin-bottom: 12px;
+    }
+
+    .collection-info a {
+        font-size: 12px;
+    }
+
+    .collection-image {
+        padding-right: 5px;
+    }
+
+
+    /* ================= ADVANTAGES ================= */
+
+    .advantages {
+        padding: 30px 0;
+    }
+
+    .advantages-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .advantage {
+        gap: 15px;
+    }
+
+    .advantage-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+
+    /* ================= FOOTER ================= */
+
+    .footer {
+        padding: 35px 0 25px;
+    }
+
+
+    .footer-subscribe {
+        gap: 20px;
+        padding-bottom: 30px;
+    }
+
+    .subscribe-info h2 {
+        font-size: 20px;
+    }
+
+    .subscribe-info p {
+        font-size: 13px;
+    }
+
+
+    .subscribe-form {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 8px;
+    }
+
+    .subscribe-form input {
+        width: 100%;
+        height: 44px;
+        border: 1px solid #aaa;
+    }
+
+    .subscribe-form button {
+        width: 100%;
+        height: 44px;
+    }
+
+
+    .footer hr {
+        margin-bottom: 30px;
+    }
+
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 20px;
+    }
+
+
+    .footer-logo {
+        grid-column: 1 / -1;
+    }
+
+    .footer-logo .logo {
+        margin-bottom: 15px;
+    }
+
+    .footer-logo .logo h1 {
+        font-size: 30px;
+    }
+
+    .footer-column h3 {
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    .footer-column li {
+        margin-bottom: 9px;
+    }
+
+    .footer-column a {
+        font-size: 12px;
+    }
+
+}
+
+
+/* =====================================================
+   ОЧЕНЬ МАЛЕНЬКИЕ ТЕЛЕФОНЫ
+   до 380px
+   ===================================================== */
+
+@media (max-width: 380px) {
+
+    .container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+
+    /* HEADER */
+
+    .top-bar {
+        font-size: 10px;
+    }
+
+    .top-links {
+        gap: 5px;
+    }
+
+    .logo h1 {
+        font-size: 24px;
+    }
+
+    .icons {
+        gap: 12px;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        height: 400px;
+    }
+
+    .hero-info h1 {
+        font-size: 26px;
+    }
+
+    .hero-info p {
+        font-size: 14px;
+    }
+
+
+    /* CATEGORIES */
+
+    .category img {
+        width: 58px;
+        height: 58px;
+    }
+
+    .category p {
+        font-size: 10px;
+    }
+
+
+    /* PRODUCTS */
+
+    .products-grid {
+        gap: 8px;
+    }
+
+    .product-images {
+        height: 200px;
+    }
+
+    .product-info h3 {
+        font-size: 12px;
+    }
+
+    .product-info .price {
+        font-size: 12px;
+    }
+
+    .card-btn {
+        font-size: 11px;
+    }
+
+
+    /* COLLECTION */
+
+    .collection-card {
+        height: 180px;
+    }
+
+    .collection-info {
+        padding: 12px;
+    }
+
+    .collection-info h3 {
+        font-size: 16px;
+    }
+
+    .collection-info p {
+        font-size: 12px;
+    }
+
+
+    /* FOOTER */
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
